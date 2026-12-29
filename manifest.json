@@ -1,0 +1,7 @@
+{
+  "name": "微信 2026 年度使用报告",
+  "short_name": "微信2026年报",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff"
+}
